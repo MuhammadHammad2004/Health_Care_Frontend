@@ -35,6 +35,13 @@ local.properties
 !debug.keystore
 .kotlin/
 
+
+# React Native
+.expo/
+*.log
+android/
+ios/
+
 # node.js
 #
 node_modules/
